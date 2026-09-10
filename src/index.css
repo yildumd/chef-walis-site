@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-sans: "Inter", "Helvetica Neue", sans-serif;
+
+  --color-char: #1C1712;
+  --color-parchment: #F2E8D5;
+  --color-ember: #B8451F;
+  --color-ember-dark: #963A19;
+  --color-sage: #5C6B4A;
+  --color-taupe: #7A6A52;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-parchment);
+  color: var(--color-char);
+  font-family: var(--font-sans);
+}
