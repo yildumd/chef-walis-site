@@ -48,13 +48,13 @@ export default function Home() {
           className="w-full h-[480px] object-cover"
         />
         <div>
-          <SectionHeading kicker="About Me" title="A career built on flavor and hospitality" />
+          <SectionHeading kicker="About Me" title="Meet Walkat Mercy Wambutda — ChefWalis" />
           <p className="text-char/80 leading-relaxed mb-4">
-            With years of hands-on experience across kitchens, culinary
-            education, and event hospitality, Chef Walis has built a
-            reputation for turning technical skill into genuine, memorable
-            experiences — whether teaching a class, running a catering
-            service, or curating a cocktail menu.
+            A certified Hospitality Industry Master Trainer and Food Safety
+            Master, ChefWalis is principal trainer at Golbees Catering
+            School and founder of the CHEFWALIS community — turning
+            technical skill into genuine, memorable experiences across
+            catering, training, and mixology.
           </p>
           <Link to="/about" className="text-ember text-sm tracking-wide border-b border-ember pb-1">
             Read the full story →

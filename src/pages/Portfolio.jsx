@@ -79,8 +79,10 @@ export default function Portfolio() {
       <section className="py-20">
         <SectionHeading id="collaborations" title="Collaborations" />
         <p className="text-char/80 leading-relaxed max-w-2xl">
-          [Brands, chefs, venues, and organizations Chef Walis has
-          collaborated with.]
+          Principal trainer at Golbees Catering School, and founder of the
+          CHEFWALIS community — a platform exploring pastry, bakery,
+          cookery, and mixology. [Additional brand and venue collaborations
+          to be added.]
         </p>
       </section>
 
@@ -95,7 +97,11 @@ export default function Portfolio() {
       <section className="py-20">
         <SectionHeading id="career" title="Career / Professional Engagements" />
         <p className="text-char/80 leading-relaxed max-w-2xl">
-          [Career timeline — roles, positions, and professional milestones.]
+          Certified Hospitality Industry Master Trainer (Institute for
+          Tourism Professionals of Nigeria) and Food Safety Master (London
+          Professional Training Center). Alum of Y Combinator's Startup
+          School and the Next Economy program; 1st runner-up, Startup Grind
+          Pitch Battle. [Full career timeline to be added.]
         </p>
       </section>
 
