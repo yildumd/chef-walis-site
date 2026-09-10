@@ -1,18 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-
-const portfolioLinks = [
-  { to: "/portfolio#recipes", label: "Recipes" },
-  { to: "/portfolio#events", label: "Events & Activities" },
-  { to: "/portfolio#media-kit", label: "Media Kit" },
-  { to: "/portfolio#trainings", label: "Trainings & Education" },
-  { to: "/portfolio#gallery", label: "Gallery" },
-  { to: "/portfolio#collaborations", label: "Collaborations" },
-  { to: "/portfolio#speaking", label: "Speaking Engagements" },
-  { to: "/portfolio#career", label: "Career" },
-  { to: "/portfolio#consultancy", label: "Consultancy" },
-  { to: "/portfolio#testimonials", label: "Testimonials" },
-];
+import portfolioTopics from "../data/portfolioTopics";
 
 function linkClass({ isActive }) {
   return `text-sm tracking-wide transition-colors ${
@@ -51,13 +39,13 @@ export default function Nav() {
             {portfolioOpen && (
               <div className="absolute left-0 top-full pt-3 w-56">
                 <ul className="bg-char text-parchment shadow-xl py-2">
-                  {portfolioLinks.map((l) => (
-                    <li key={l.label}>
+                  {portfolioTopics.map((t) => (
+                    <li key={t.slug}>
                       <a
-                        href={l.to}
+                        href={`/portfolio#${t.slug}`}
                         className="block px-4 py-2 text-sm hover:bg-ember/90 transition-colors"
                       >
-                        {l.label}
+                        {t.title}
                       </a>
                     </li>
                   ))}

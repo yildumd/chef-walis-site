@@ -7,9 +7,9 @@ export default function Home() {
       {/* Hero */}
       <section className="relative h-[92vh] min-h-[560px] flex items-end">
         <img
-          src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1600&auto=format&fit=crop"
-          alt="Chef Walis plating a dish"
-          className="absolute inset-0 w-full h-full object-cover"
+          src="/photos/portrait-arms-crossed.jpg"
+          alt="Chef Walis in her kitchen"
+          className="absolute inset-0 w-full h-full object-cover object-top"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-char/90 via-char/30 to-char/10" />
         <div className="relative max-w-6xl mx-auto px-6 pb-16 w-full">
@@ -43,9 +43,9 @@ export default function Home() {
       {/* About teaser */}
       <section className="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-14 items-center">
         <img
-          src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?q=80&w=1200&auto=format&fit=crop"
-          alt="Chef Walis at work in the kitchen"
-          className="w-full h-[480px] object-cover"
+          src="/photos/portrait-leaning-counter.jpg"
+          alt="Chef Walis"
+          className="w-full h-[480px] object-cover object-top"
         />
         <div>
           <SectionHeading kicker="About Me" title="Meet Walkat Mercy Wambutda — ChefWalis" />
@@ -73,23 +73,26 @@ export default function Home() {
             {[
               {
                 title: "Recipes",
+                slug: "recipes",
                 desc: "Signature dishes and techniques, documented and shared.",
-                img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop",
+                img: "/photos/plated-dough-balls.jpg",
               },
               {
                 title: "Trainings & Education",
+                slug: "trainings",
                 desc: "Culinary and mixology training programs and workshops.",
-                img: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=800&auto=format&fit=crop",
+                img: "/photos/training-group-dough.jpg",
               },
               {
                 title: "Gallery",
+                slug: "gallery",
                 desc: "Moments from events, kitchens, and collaborations.",
-                img: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop",
+                img: "/photos/plating-sauce-drip.jpg",
               },
             ].map((item) => (
               <Link
                 key={item.title}
-                to={`/portfolio#${item.title.toLowerCase().split(" ")[0]}`}
+                to={`/portfolio#${item.slug}`}
                 className="group block"
               >
                 <div className="overflow-hidden">

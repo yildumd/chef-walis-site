@@ -3,9 +3,9 @@ export default function About() {
     <div>
       <section className="relative h-[50vh] min-h-[360px] flex items-end">
         <img
-          src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?q=80&w=1600&auto=format&fit=crop"
+          src="/photos/portrait-building-laughing.jpg"
           alt="Chef Walis portrait"
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 w-full h-full object-cover object-top"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-char/90 to-char/10" />
         <div className="relative max-w-6xl mx-auto px-6 pb-14">

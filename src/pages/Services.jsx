@@ -13,7 +13,7 @@ const services = [
     id: "catering",
     title: "Catering Services",
     desc: "Full-service catering for weddings, corporate events, and private functions — custom menus built around your occasion and guest count.",
-    img: "https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=900&auto=format&fit=crop",
+    img: "/photos/action-cooking-red.jpg",
   },
   {
     id: "mixology",
@@ -28,10 +28,7 @@ const services = [
     ),
   },
   {
-    id: "small-chops",
-    title: "On-the-Spot Small Chops",
-    desc: "Freshly fried small chops made live at your event — spring rolls, samosas, puff-puff, and more, served hot.",
-    img: "https://images.unsplash.com/photo-1541014741259-de529411b96a?q=80&w=900&auto=format&fit=crop",
+    img: "/photos/event-frying-chops.jpg",
     pricing: (dark) => (
       <>
         <PriceTable
