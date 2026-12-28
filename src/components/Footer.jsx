@@ -1,9 +1,7 @@
 const socials = [
-  { label: "Instagram", href: "#" },
-  { label: "Facebook", href: "#" },
-  { label: "TikTok", href: "#" },
-  { label: "YouTube", href: "#" },
-  { label: "LinkedIn", href: "#" },
+  { label: "Instagram", href: "https://www.instagram.com/chefwalis" },
+  { label: "Facebook", href: "https://www.facebook.com/share/1CjTWbVeTK/" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/chef-walis-ba1018117" },
 ];
 
 export default function Footer() {
@@ -23,7 +21,7 @@ export default function Footer() {
           <ul className="space-y-2">
             {socials.map((s) => (
               <li key={s.label}>
-                <a href={s.href} className="text-sm text-parchment/80 hover:text-ember transition-colors">
+                <a href={s.href} target="_blank" rel="noopener noreferrer" className="text-sm text-parchment/80 hover:text-ember transition-colors">
                   {s.label}
                 </a>
               </li>

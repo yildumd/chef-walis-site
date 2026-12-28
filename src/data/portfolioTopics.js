@@ -9,13 +9,13 @@ const topics = [
     slug: "events",
     title: "Events & Activities",
     teaser: "Pop-ups, tastings, and activities Chef Walis has led.",
-    img: "/photos/event-group-festival.jpg",
+    img: "/photos/season-shawarma-prep.jpg",
   },
   {
     slug: "media-kit",
     title: "Media Kit",
     teaser: "Press photos, bio, and brand assets for collaborators.",
-    img: "/photos/editorial-red-dress.jpg",
+    img: "/photos/portrait-burgundy-smile.jpg",
   },
   {
     slug: "trainings",

@@ -14,6 +14,12 @@ const gallery = [
   "/photos/training-chopping-garlic.jpg",
   "/photos/training-group-stove.jpg",
   "/photos/plating-dusting-dessert.jpg",
+  "/photos/portrait-season-arms-crossed.jpg",
+  "/photos/portrait-orange-backdrop.jpg",
+  "/photos/season-newspaper-duo.jpg",
+  "/photos/portrait-burgundy-hands.jpg",
+  "/photos/portrait-season-watch.jpg",
+  "/photos/season-celebrating.jpg",
 ];
 
 const trainingPhotos = [
@@ -51,6 +57,47 @@ export default function Portfolio() {
 
       <section className="py-20">
         <SectionHeading id="events" title="Events & Activities" />
+
+        <div className="mb-14">
+          <p className="text-ember text-sm tracking-wide mb-3">Featured · Jos Food Festival 2026</p>
+          <h3 className="font-display text-2xl md:text-3xl mb-4">The Season — 3,000 Shawarmas in 24 Hours</h3>
+          <p className="text-char/80 leading-relaxed max-w-2xl mb-8">
+            Chef Walis was part of the culinary team behind The Season, Chef
+            Elvis's record attempt at the Jos Food Festival (Nirvana Park &
+            Gardens, Jos, December 2026), headlined by Bama Mayonnaise. The
+            challenge: prepare and serve at least 3,000 Nigerian-style
+            shawarmas in 24 hours. The team's count reached about 3,300. The
+            attempt is subject to official verification.
+          </p>
+          <div className="grid md:grid-cols-3 gap-4">
+            <img
+              src="/photos/season-shawarma-prep.jpg"
+              alt="Chef Walis preparing shawarmas at The Season"
+              className="w-full h-72 object-cover md:col-span-2"
+            />
+            <img
+              src="/photos/season-celebrating.jpg"
+              alt="The kitchen team celebrating during The Season"
+              className="w-full h-72 object-cover"
+            />
+            <img
+              src="/photos/season-team-bama.jpg"
+              alt="The Season team with Chef Elvis"
+              className="w-full h-64 object-cover"
+            />
+            <img
+              src="/photos/season-team-thumbs-up.jpg"
+              alt="The Season core team"
+              className="w-full h-64 object-cover"
+            />
+            <img
+              src="/photos/season-team-trio.jpg"
+              alt="The Season chefs in studio"
+              className="w-full h-64 object-cover object-top"
+            />
+          </div>
+        </div>
+
         <div className="grid sm:grid-cols-2 gap-6 mb-6">
           <img
             src="/photos/event-frying-chops.jpg"
@@ -64,8 +111,8 @@ export default function Portfolio() {
           />
         </div>
         <p className="text-char/80 leading-relaxed max-w-2xl">
-          [Full list of past events, pop-ups, tastings, and activities to be
-          added, with dates and short descriptions.]
+          [More past events, pop-ups, tastings, and activities to be added,
+          with dates and short descriptions.]
         </p>
       </section>
 
@@ -73,13 +120,13 @@ export default function Portfolio() {
         <SectionHeading id="media-kit" title="Media Kit" />
         <div className="grid sm:grid-cols-2 gap-6 mb-6">
           <img
-            src="/photos/editorial-red-dress.jpg"
+            src="/photos/portrait-burgundy-smile.jpg"
             alt="Chef Walis editorial portrait"
             className="w-full h-[420px] object-cover object-top"
           />
           <img
-            src="/photos/editorial-closeup.jpg"
-            alt="Chef Walis close-up portrait"
+            src="/photos/portrait-studio-white.jpg"
+            alt="Chef Walis headshot"
             className="w-full h-[420px] object-cover object-top"
           />
         </div>
@@ -115,7 +162,7 @@ export default function Portfolio() {
         <SectionHeading id="gallery" title="Gallery" />
         <div className="grid sm:grid-cols-3 gap-4">
           {gallery.map((src, i) => (
-            <img key={i} src={src} alt="" className="w-full h-56 object-cover" />
+            <img key={i} src={src} alt="" className="w-full h-56 object-cover object-top" />
           ))}
         </div>
       </section>
